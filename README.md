@@ -1,6 +1,4 @@
-# 🧠 Neurabase: Prime Local Agentic AI Workspace
-
-![Neurabase Banner](public/Neurabase.png)
+# 🧠 Neurabase - Local AI Workspace
 
 **Neurabase** คือพื้นที่ทำงานอัจฉริยะแบบ **Local-First AI** ที่ทำงานบนเบราว์เซอร์ของคุณ 100% (Client-Side Only) โดยใช้ศักยภาพของฮาร์ดแวร์ในเครื่องคุณเอง (WebGPU) ผสานกับความสามารถแบบ **Agentic AI** ที่ไม่เพียงแค่ "คุย" แต่สามารถ "คิด วางแผน และนำเสนอ" ข้อมูลในรูปแบบ Graphic Interface ได้อย่างมืออาชีพ
 
